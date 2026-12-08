@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 605 >>
+stream
+BT
+/F1 12 Tf
+16 TL
+48 750 Td
+(Taylor Sample - Fictional Resume) Tj
+T*
+(taylor@example.com) Tj
+T*
+(Summary) Tj
+T*
+(Junior developer who builds Python tools for data teams.) Tj
+T*
+(Skills) Tj
+T*
+(Python, SQL, Git, C++, C#, .NET, Node.js) Tj
+T*
+(Experience) Tj
+T*
+(Demo Data Studio - Junior Developer \(fictional role\)) Tj
+T*
+(Built 3 Python scripts to validate weekly sales records.) Tj
+T*
+(Wrote SQL queries to summarize monthly sales.) Tj
+T*
+(Projects) Tj
+T*
+(Created a reporting tool that checks 12 data fields.) Tj
+T*
+(Education) Tj
+T*
+(BSc Computer Science - Example University \(fictional\)) Tj
+T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+967
+%%EOF

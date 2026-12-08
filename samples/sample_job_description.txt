@@ -1,0 +1,1 @@
+We are hiring a junior developer to build Python tools for our data team. Required skills include Python, SQL, and Docker. The developer will write SQL queries, validate data quality, and maintain reporting scripts.
