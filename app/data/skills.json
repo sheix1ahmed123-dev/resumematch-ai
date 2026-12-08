@@ -1,0 +1,1823 @@
+[
+  {
+    "name": ".NET",
+    "aliases": [
+      "Dotnet",
+      "Dot NET"
+    ]
+  },
+  {
+    "name": "A/B testing",
+    "aliases": [
+      "AB testing"
+    ]
+  },
+  {
+    "name": "Acceptance criteria",
+    "aliases": []
+  },
+  {
+    "name": "Acceptance testing",
+    "aliases": []
+  },
+  {
+    "name": "Access control",
+    "aliases": []
+  },
+  {
+    "name": "Accessibility testing",
+    "aliases": []
+  },
+  {
+    "name": "Active listening",
+    "aliases": []
+  },
+  {
+    "name": "Adaptability",
+    "aliases": []
+  },
+  {
+    "name": "Agile",
+    "aliases": []
+  },
+  {
+    "name": "Amazon DynamoDB",
+    "aliases": [
+      "DynamoDB"
+    ]
+  },
+  {
+    "name": "Amazon EC2",
+    "aliases": [
+      "AWS EC2"
+    ]
+  },
+  {
+    "name": "Amazon ECS",
+    "aliases": []
+  },
+  {
+    "name": "Amazon EKS",
+    "aliases": []
+  },
+  {
+    "name": "Amazon RDS",
+    "aliases": []
+  },
+  {
+    "name": "Amazon Redshift",
+    "aliases": [
+      "Redshift"
+    ]
+  },
+  {
+    "name": "Amazon S3",
+    "aliases": [
+      "AWS S3"
+    ]
+  },
+  {
+    "name": "Amazon Web Services",
+    "aliases": [
+      "AWS"
+    ]
+  },
+  {
+    "name": "Analytical thinking",
+    "aliases": []
+  },
+  {
+    "name": "Angular",
+    "aliases": []
+  },
+  {
+    "name": "Anomaly detection",
+    "aliases": []
+  },
+  {
+    "name": "Ansible",
+    "aliases": []
+  },
+  {
+    "name": "Apache Airflow",
+    "aliases": [
+      "Airflow"
+    ]
+  },
+  {
+    "name": "Apache Beam",
+    "aliases": []
+  },
+  {
+    "name": "Apache Cassandra",
+    "aliases": [
+      "Cassandra"
+    ]
+  },
+  {
+    "name": "Apache Flink",
+    "aliases": [
+      "Flink"
+    ]
+  },
+  {
+    "name": "Apache HTTP Server",
+    "aliases": [
+      "Apache HTTPD"
+    ]
+  },
+  {
+    "name": "Apache Kafka",
+    "aliases": [
+      "Kafka"
+    ]
+  },
+  {
+    "name": "Apache Parquet",
+    "aliases": [
+      "Parquet"
+    ]
+  },
+  {
+    "name": "Apache Spark",
+    "aliases": [
+      "Spark"
+    ]
+  },
+  {
+    "name": "API design",
+    "aliases": []
+  },
+  {
+    "name": "API documentation",
+    "aliases": []
+  },
+  {
+    "name": "API versioning",
+    "aliases": []
+  },
+  {
+    "name": "Application monitoring",
+    "aliases": []
+  },
+  {
+    "name": "Argo CD",
+    "aliases": [
+      "ArgoCD"
+    ]
+  },
+  {
+    "name": "ASP.NET Core",
+    "aliases": [
+      "ASP NET Core"
+    ]
+  },
+  {
+    "name": "Assembly language",
+    "aliases": [
+      "Assembly programming"
+    ]
+  },
+  {
+    "name": "Astro",
+    "aliases": []
+  },
+  {
+    "name": "Attention to detail",
+    "aliases": []
+  },
+  {
+    "name": "Audit logging",
+    "aliases": []
+  },
+  {
+    "name": "AWS CloudFormation",
+    "aliases": [
+      "CloudFormation"
+    ]
+  },
+  {
+    "name": "AWS Lambda",
+    "aliases": []
+  },
+  {
+    "name": "Azure DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Azure Functions",
+    "aliases": []
+  },
+  {
+    "name": "Azure Kubernetes Service",
+    "aliases": [
+      "AKS"
+    ]
+  },
+  {
+    "name": "Babel",
+    "aliases": []
+  },
+  {
+    "name": "Backlog refinement",
+    "aliases": []
+  },
+  {
+    "name": "Backup and recovery",
+    "aliases": []
+  },
+  {
+    "name": "Bash",
+    "aliases": [
+      "Bash scripting"
+    ]
+  },
+  {
+    "name": "Batch processing",
+    "aliases": []
+  },
+  {
+    "name": "Behavior-driven development",
+    "aliases": [
+      "BDD",
+      "Behaviour-driven development"
+    ]
+  },
+  {
+    "name": "Bitbucket",
+    "aliases": []
+  },
+  {
+    "name": "Bootstrap",
+    "aliases": []
+  },
+  {
+    "name": "Business analysis",
+    "aliases": []
+  },
+  {
+    "name": "Business intelligence",
+    "aliases": []
+  },
+  {
+    "name": "C programming",
+    "aliases": [
+      "C language"
+    ]
+  },
+  {
+    "name": "C#",
+    "aliases": [
+      "CSharp",
+      "C sharp"
+    ]
+  },
+  {
+    "name": "C++",
+    "aliases": [
+      "CPP",
+      "C plus plus"
+    ]
+  },
+  {
+    "name": "Caching",
+    "aliases": []
+  },
+  {
+    "name": "Capacity planning",
+    "aliases": []
+  },
+  {
+    "name": "CatBoost",
+    "aliases": []
+  },
+  {
+    "name": "Celery",
+    "aliases": []
+  },
+  {
+    "name": "Certificate management",
+    "aliases": []
+  },
+  {
+    "name": "Change management",
+    "aliases": []
+  },
+  {
+    "name": "CircleCI",
+    "aliases": []
+  },
+  {
+    "name": "Classification",
+    "aliases": []
+  },
+  {
+    "name": "ClickHouse",
+    "aliases": []
+  },
+  {
+    "name": "Cloud architecture",
+    "aliases": []
+  },
+  {
+    "name": "Cloud cost optimization",
+    "aliases": []
+  },
+  {
+    "name": "Cloud security",
+    "aliases": []
+  },
+  {
+    "name": "Clustering",
+    "aliases": []
+  },
+  {
+    "name": "Coaching",
+    "aliases": []
+  },
+  {
+    "name": "COBOL",
+    "aliases": []
+  },
+  {
+    "name": "Communication",
+    "aliases": [
+      "Communication skills"
+    ]
+  },
+  {
+    "name": "Computer vision",
+    "aliases": []
+  },
+  {
+    "name": "Conflict resolution",
+    "aliases": []
+  },
+  {
+    "name": "Containerization",
+    "aliases": [
+      "Containerisation"
+    ]
+  },
+  {
+    "name": "Continuous delivery",
+    "aliases": []
+  },
+  {
+    "name": "Continuous deployment",
+    "aliases": []
+  },
+  {
+    "name": "Continuous integration",
+    "aliases": []
+  },
+  {
+    "name": "Cosine similarity",
+    "aliases": []
+  },
+  {
+    "name": "Creative thinking",
+    "aliases": []
+  },
+  {
+    "name": "Critical thinking",
+    "aliases": []
+  },
+  {
+    "name": "Cross-functional collaboration",
+    "aliases": [
+      "Cross functional collaboration"
+    ]
+  },
+  {
+    "name": "Cross-validation",
+    "aliases": [
+      "Cross validation"
+    ]
+  },
+  {
+    "name": "CSS",
+    "aliases": [
+      "CSS3"
+    ]
+  },
+  {
+    "name": "Customer service",
+    "aliases": []
+  },
+  {
+    "name": "Cypress",
+    "aliases": []
+  },
+  {
+    "name": "Dart",
+    "aliases": []
+  },
+  {
+    "name": "Dashboard development",
+    "aliases": []
+  },
+  {
+    "name": "Dask",
+    "aliases": []
+  },
+  {
+    "name": "Data cleaning",
+    "aliases": [
+      "Data cleansing"
+    ]
+  },
+  {
+    "name": "Data encryption",
+    "aliases": []
+  },
+  {
+    "name": "Data governance",
+    "aliases": []
+  },
+  {
+    "name": "Data integration",
+    "aliases": []
+  },
+  {
+    "name": "Data lineage",
+    "aliases": []
+  },
+  {
+    "name": "Data modeling",
+    "aliases": [
+      "Data modelling"
+    ]
+  },
+  {
+    "name": "Data pipelines",
+    "aliases": [
+      "Data pipeline"
+    ]
+  },
+  {
+    "name": "Data privacy",
+    "aliases": []
+  },
+  {
+    "name": "Data profiling",
+    "aliases": []
+  },
+  {
+    "name": "Data quality",
+    "aliases": []
+  },
+  {
+    "name": "Data validation",
+    "aliases": []
+  },
+  {
+    "name": "Data visualization",
+    "aliases": [
+      "Data visualisation"
+    ]
+  },
+  {
+    "name": "Data warehousing",
+    "aliases": []
+  },
+  {
+    "name": "Database indexing",
+    "aliases": []
+  },
+  {
+    "name": "Database migration",
+    "aliases": [
+      "Database migrations"
+    ]
+  },
+  {
+    "name": "Database normalization",
+    "aliases": [
+      "Database normalisation"
+    ]
+  },
+  {
+    "name": "Databricks",
+    "aliases": []
+  },
+  {
+    "name": "Datadog",
+    "aliases": []
+  },
+  {
+    "name": "DAX",
+    "aliases": [
+      "Data Analysis Expressions"
+    ]
+  },
+  {
+    "name": "dbt",
+    "aliases": [
+      "Data build tool"
+    ]
+  },
+  {
+    "name": "Debian",
+    "aliases": []
+  },
+  {
+    "name": "Decision making",
+    "aliases": [
+      "Decision-making"
+    ]
+  },
+  {
+    "name": "Deep learning",
+    "aliases": [
+      "DL"
+    ]
+  },
+  {
+    "name": "Delegation",
+    "aliases": []
+  },
+  {
+    "name": "Delta Lake",
+    "aliases": []
+  },
+  {
+    "name": "Dependency injection",
+    "aliases": []
+  },
+  {
+    "name": "Dimensional modeling",
+    "aliases": [
+      "Dimensional modelling"
+    ]
+  },
+  {
+    "name": "Disaster recovery",
+    "aliases": []
+  },
+  {
+    "name": "Distributed systems",
+    "aliases": []
+  },
+  {
+    "name": "Distributed tracing",
+    "aliases": []
+  },
+  {
+    "name": "Django",
+    "aliases": []
+  },
+  {
+    "name": "Django REST Framework",
+    "aliases": [
+      "DRF"
+    ]
+  },
+  {
+    "name": "DNS",
+    "aliases": [
+      "Domain Name System"
+    ]
+  },
+  {
+    "name": "Docker",
+    "aliases": []
+  },
+  {
+    "name": "Docker Compose",
+    "aliases": [
+      "docker-compose"
+    ]
+  },
+  {
+    "name": "Domain-driven design",
+    "aliases": [
+      "DDD"
+    ]
+  },
+  {
+    "name": "DuckDB",
+    "aliases": []
+  },
+  {
+    "name": "DVC",
+    "aliases": [
+      "Data Version Control"
+    ]
+  },
+  {
+    "name": "Elasticsearch",
+    "aliases": []
+  },
+  {
+    "name": "Elixir",
+    "aliases": []
+  },
+  {
+    "name": "ELT",
+    "aliases": [
+      "Extract load transform"
+    ]
+  },
+  {
+    "name": "End-to-end testing",
+    "aliases": [
+      "E2E testing",
+      "End to end testing"
+    ]
+  },
+  {
+    "name": "Ensemble learning",
+    "aliases": []
+  },
+  {
+    "name": "Entity Framework Core",
+    "aliases": [
+      "EF Core"
+    ]
+  },
+  {
+    "name": "ESLint",
+    "aliases": []
+  },
+  {
+    "name": "ETL",
+    "aliases": [
+      "Extract transform load"
+    ]
+  },
+  {
+    "name": "Event-driven architecture",
+    "aliases": [
+      "Event driven architecture"
+    ]
+  },
+  {
+    "name": "Experimental design",
+    "aliases": []
+  },
+  {
+    "name": "Express.js",
+    "aliases": [
+      "ExpressJS"
+    ]
+  },
+  {
+    "name": "F#",
+    "aliases": [
+      "FSharp"
+    ]
+  },
+  {
+    "name": "Facilitation",
+    "aliases": []
+  },
+  {
+    "name": "FastAPI",
+    "aliases": []
+  },
+  {
+    "name": "Fastify",
+    "aliases": []
+  },
+  {
+    "name": "Feature engineering",
+    "aliases": []
+  },
+  {
+    "name": "Feature selection",
+    "aliases": []
+  },
+  {
+    "name": "Financial modeling",
+    "aliases": [
+      "Financial modelling"
+    ]
+  },
+  {
+    "name": "Firebase",
+    "aliases": []
+  },
+  {
+    "name": "Flask",
+    "aliases": []
+  },
+  {
+    "name": "Fluent Bit",
+    "aliases": []
+  },
+  {
+    "name": "Forecasting",
+    "aliases": []
+  },
+  {
+    "name": "Fortran",
+    "aliases": []
+  },
+  {
+    "name": "Git",
+    "aliases": []
+  },
+  {
+    "name": "GitHub",
+    "aliases": []
+  },
+  {
+    "name": "GitHub Actions",
+    "aliases": []
+  },
+  {
+    "name": "GitLab",
+    "aliases": []
+  },
+  {
+    "name": "GitLab CI/CD",
+    "aliases": [
+      "GitLab CI"
+    ]
+  },
+  {
+    "name": "GitOps",
+    "aliases": []
+  },
+  {
+    "name": "Giving feedback",
+    "aliases": []
+  },
+  {
+    "name": "Go",
+    "aliases": [
+      "Golang"
+    ]
+  },
+  {
+    "name": "Google BigQuery",
+    "aliases": [
+      "BigQuery"
+    ]
+  },
+  {
+    "name": "Google Cloud Platform",
+    "aliases": [
+      "GCP",
+      "Google Cloud"
+    ]
+  },
+  {
+    "name": "Google Cloud Run",
+    "aliases": [
+      "Cloud Run"
+    ]
+  },
+  {
+    "name": "Google Cloud Storage",
+    "aliases": []
+  },
+  {
+    "name": "Google Kubernetes Engine",
+    "aliases": [
+      "GKE"
+    ]
+  },
+  {
+    "name": "Grafana",
+    "aliases": []
+  },
+  {
+    "name": "GraphQL",
+    "aliases": []
+  },
+  {
+    "name": "Groovy",
+    "aliases": []
+  },
+  {
+    "name": "gRPC",
+    "aliases": []
+  },
+  {
+    "name": "Haskell",
+    "aliases": []
+  },
+  {
+    "name": "Helm",
+    "aliases": []
+  },
+  {
+    "name": "Hibernate ORM",
+    "aliases": []
+  },
+  {
+    "name": "High availability",
+    "aliases": []
+  },
+  {
+    "name": "HTML",
+    "aliases": [
+      "HTML5"
+    ]
+  },
+  {
+    "name": "HTTP",
+    "aliases": []
+  },
+  {
+    "name": "Hugging Face Transformers",
+    "aliases": []
+  },
+  {
+    "name": "Hyperparameter tuning",
+    "aliases": []
+  },
+  {
+    "name": "Hypothesis testing",
+    "aliases": []
+  },
+  {
+    "name": "Identity and access management",
+    "aliases": [
+      "IAM"
+    ]
+  },
+  {
+    "name": "Incident response",
+    "aliases": []
+  },
+  {
+    "name": "InfluxDB",
+    "aliases": []
+  },
+  {
+    "name": "Infrastructure as code",
+    "aliases": [
+      "IaC"
+    ]
+  },
+  {
+    "name": "Integration testing",
+    "aliases": [
+      "Integration tests"
+    ]
+  },
+  {
+    "name": "Interviewing",
+    "aliases": []
+  },
+  {
+    "name": "Jaeger",
+    "aliases": []
+  },
+  {
+    "name": "Java",
+    "aliases": []
+  },
+  {
+    "name": "JavaScript",
+    "aliases": [
+      "JS",
+      "ECMAScript"
+    ]
+  },
+  {
+    "name": "Jenkins",
+    "aliases": []
+  },
+  {
+    "name": "Jest",
+    "aliases": []
+  },
+  {
+    "name": "JSON Schema",
+    "aliases": []
+  },
+  {
+    "name": "JSON Web Tokens",
+    "aliases": [
+      "JWT",
+      "JSON Web Token"
+    ]
+  },
+  {
+    "name": "Julia",
+    "aliases": []
+  },
+  {
+    "name": "JUnit",
+    "aliases": []
+  },
+  {
+    "name": "Jupyter Notebook",
+    "aliases": [
+      "Jupyter Notebooks"
+    ]
+  },
+  {
+    "name": "Kanban",
+    "aliases": []
+  },
+  {
+    "name": "Keras",
+    "aliases": []
+  },
+  {
+    "name": "Kibana",
+    "aliases": []
+  },
+  {
+    "name": "Knowledge sharing",
+    "aliases": []
+  },
+  {
+    "name": "Kotlin",
+    "aliases": []
+  },
+  {
+    "name": "KPI reporting",
+    "aliases": []
+  },
+  {
+    "name": "Kubernetes",
+    "aliases": [
+      "K8s"
+    ]
+  },
+  {
+    "name": "Laravel",
+    "aliases": []
+  },
+  {
+    "name": "Leadership",
+    "aliases": []
+  },
+  {
+    "name": "LightGBM",
+    "aliases": []
+  },
+  {
+    "name": "Linux",
+    "aliases": []
+  },
+  {
+    "name": "Load balancing",
+    "aliases": []
+  },
+  {
+    "name": "Load testing",
+    "aliases": []
+  },
+  {
+    "name": "Log analysis",
+    "aliases": []
+  },
+  {
+    "name": "Logstash",
+    "aliases": []
+  },
+  {
+    "name": "Looker",
+    "aliases": []
+  },
+  {
+    "name": "Looker Studio",
+    "aliases": []
+  },
+  {
+    "name": "Lua",
+    "aliases": []
+  },
+  {
+    "name": "Machine learning",
+    "aliases": [
+      "ML"
+    ]
+  },
+  {
+    "name": "MariaDB",
+    "aliases": []
+  },
+  {
+    "name": "Master data management",
+    "aliases": []
+  },
+  {
+    "name": "MATLAB",
+    "aliases": []
+  },
+  {
+    "name": "Matplotlib",
+    "aliases": []
+  },
+  {
+    "name": "Meeting facilitation",
+    "aliases": []
+  },
+  {
+    "name": "Mentoring",
+    "aliases": [
+      "Mentorship"
+    ]
+  },
+  {
+    "name": "Message queues",
+    "aliases": [
+      "Message queue"
+    ]
+  },
+  {
+    "name": "Microservices",
+    "aliases": [
+      "Microservice architecture"
+    ]
+  },
+  {
+    "name": "Microsoft Azure",
+    "aliases": [
+      "Azure"
+    ]
+  },
+  {
+    "name": "Microsoft Excel",
+    "aliases": [
+      "Excel"
+    ]
+  },
+  {
+    "name": "Microsoft SQL Server",
+    "aliases": [
+      "MS SQL Server",
+      "MSSQL"
+    ]
+  },
+  {
+    "name": "MLflow",
+    "aliases": []
+  },
+  {
+    "name": "Mockito",
+    "aliases": []
+  },
+  {
+    "name": "Model evaluation",
+    "aliases": []
+  },
+  {
+    "name": "MongoDB",
+    "aliases": []
+  },
+  {
+    "name": "Multi-factor authentication",
+    "aliases": [
+      "MFA"
+    ]
+  },
+  {
+    "name": "MySQL",
+    "aliases": []
+  },
+  {
+    "name": "Named entity recognition",
+    "aliases": [
+      "NER"
+    ]
+  },
+  {
+    "name": "Natural language processing",
+    "aliases": [
+      "NLP"
+    ]
+  },
+  {
+    "name": "Negotiation",
+    "aliases": []
+  },
+  {
+    "name": "Neo4j",
+    "aliases": []
+  },
+  {
+    "name": "NestJS",
+    "aliases": [
+      "Nest.js"
+    ]
+  },
+  {
+    "name": "Network security",
+    "aliases": []
+  },
+  {
+    "name": "Network troubleshooting",
+    "aliases": []
+  },
+  {
+    "name": "Next.js",
+    "aliases": [
+      "NextJS"
+    ]
+  },
+  {
+    "name": "Nginx",
+    "aliases": []
+  },
+  {
+    "name": "NLTK",
+    "aliases": []
+  },
+  {
+    "name": "Node.js",
+    "aliases": [
+      "NodeJS",
+      "Node JS"
+    ]
+  },
+  {
+    "name": "NumPy",
+    "aliases": []
+  },
+  {
+    "name": "Nuxt",
+    "aliases": [
+      "Nuxt.js"
+    ]
+  },
+  {
+    "name": "OAuth 2.0",
+    "aliases": [
+      "OAuth2",
+      "OAuth 2"
+    ]
+  },
+  {
+    "name": "Objective-C",
+    "aliases": []
+  },
+  {
+    "name": "ONNX",
+    "aliases": []
+  },
+  {
+    "name": "OpenAPI",
+    "aliases": []
+  },
+  {
+    "name": "OpenCV",
+    "aliases": []
+  },
+  {
+    "name": "OpenID Connect",
+    "aliases": [
+      "OIDC"
+    ]
+  },
+  {
+    "name": "OpenSearch",
+    "aliases": []
+  },
+  {
+    "name": "OpenTelemetry",
+    "aliases": []
+  },
+  {
+    "name": "Oracle Database",
+    "aliases": [
+      "Oracle DB"
+    ]
+  },
+  {
+    "name": "Packer",
+    "aliases": []
+  },
+  {
+    "name": "pandas",
+    "aliases": []
+  },
+  {
+    "name": "Performance testing",
+    "aliases": []
+  },
+  {
+    "name": "Performance tuning",
+    "aliases": []
+  },
+  {
+    "name": "Perl",
+    "aliases": []
+  },
+  {
+    "name": "PHP",
+    "aliases": []
+  },
+  {
+    "name": "PL/SQL",
+    "aliases": []
+  },
+  {
+    "name": "Playwright",
+    "aliases": []
+  },
+  {
+    "name": "Plotly",
+    "aliases": []
+  },
+  {
+    "name": "Polars",
+    "aliases": []
+  },
+  {
+    "name": "PostgreSQL",
+    "aliases": [
+      "Postgres"
+    ]
+  },
+  {
+    "name": "Postman",
+    "aliases": []
+  },
+  {
+    "name": "Power BI",
+    "aliases": [
+      "PowerBI"
+    ]
+  },
+  {
+    "name": "Power Query",
+    "aliases": []
+  },
+  {
+    "name": "PowerShell",
+    "aliases": [
+      "PowerShell scripting"
+    ]
+  },
+  {
+    "name": "Presentation skills",
+    "aliases": []
+  },
+  {
+    "name": "Prettier",
+    "aliases": []
+  },
+  {
+    "name": "Prioritization",
+    "aliases": [
+      "Prioritisation"
+    ]
+  },
+  {
+    "name": "Prisma ORM",
+    "aliases": []
+  },
+  {
+    "name": "Problem solving",
+    "aliases": [
+      "Problem-solving"
+    ]
+  },
+  {
+    "name": "Process management",
+    "aliases": []
+  },
+  {
+    "name": "Process mapping",
+    "aliases": []
+  },
+  {
+    "name": "Product management",
+    "aliases": []
+  },
+  {
+    "name": "Project management",
+    "aliases": []
+  },
+  {
+    "name": "Prometheus",
+    "aliases": []
+  },
+  {
+    "name": "Prototyping",
+    "aliases": []
+  },
+  {
+    "name": "Public speaking",
+    "aliases": []
+  },
+  {
+    "name": "Pulumi",
+    "aliases": []
+  },
+  {
+    "name": "Pydantic",
+    "aliases": []
+  },
+  {
+    "name": "PySpark",
+    "aliases": []
+  },
+  {
+    "name": "pytest",
+    "aliases": []
+  },
+  {
+    "name": "Python",
+    "aliases": [
+      "Python programming"
+    ]
+  },
+  {
+    "name": "PyTorch",
+    "aliases": []
+  },
+  {
+    "name": "Query optimization",
+    "aliases": [
+      "Query optimisation"
+    ]
+  },
+  {
+    "name": "R programming",
+    "aliases": [
+      "R language"
+    ]
+  },
+  {
+    "name": "Rate limiting",
+    "aliases": []
+  },
+  {
+    "name": "React",
+    "aliases": [
+      "React.js",
+      "ReactJS"
+    ]
+  },
+  {
+    "name": "Recommendation systems",
+    "aliases": [
+      "Recommender systems"
+    ]
+  },
+  {
+    "name": "Red Hat Enterprise Linux",
+    "aliases": [
+      "RHEL"
+    ]
+  },
+  {
+    "name": "Redis",
+    "aliases": []
+  },
+  {
+    "name": "Redux",
+    "aliases": []
+  },
+  {
+    "name": "Regression analysis",
+    "aliases": []
+  },
+  {
+    "name": "Regression testing",
+    "aliases": []
+  },
+  {
+    "name": "Reinforcement learning",
+    "aliases": []
+  },
+  {
+    "name": "Relationship building",
+    "aliases": []
+  },
+  {
+    "name": "Release management",
+    "aliases": []
+  },
+  {
+    "name": "Requirements gathering",
+    "aliases": []
+  },
+  {
+    "name": "Research skills",
+    "aliases": []
+  },
+  {
+    "name": "Resource planning",
+    "aliases": []
+  },
+  {
+    "name": "REST APIs",
+    "aliases": [
+      "REST API",
+      "RESTful APIs",
+      "RESTful API"
+    ]
+  },
+  {
+    "name": "Reverse proxying",
+    "aliases": [
+      "Reverse proxy"
+    ]
+  },
+  {
+    "name": "Risk management",
+    "aliases": []
+  },
+  {
+    "name": "Role-based access control",
+    "aliases": [
+      "RBAC"
+    ]
+  },
+  {
+    "name": "Root cause analysis",
+    "aliases": [
+      "RCA"
+    ]
+  },
+  {
+    "name": "Ruby",
+    "aliases": []
+  },
+  {
+    "name": "Ruby on Rails",
+    "aliases": [
+      "Rails"
+    ]
+  },
+  {
+    "name": "Rust",
+    "aliases": []
+  },
+  {
+    "name": "SAML",
+    "aliases": []
+  },
+  {
+    "name": "Sass",
+    "aliases": [
+      "SCSS"
+    ]
+  },
+  {
+    "name": "Scala",
+    "aliases": []
+  },
+  {
+    "name": "scikit-learn",
+    "aliases": [
+      "sklearn",
+      "scikit learn"
+    ]
+  },
+  {
+    "name": "SciPy",
+    "aliases": []
+  },
+  {
+    "name": "Scrum",
+    "aliases": []
+  },
+  {
+    "name": "Seaborn",
+    "aliases": []
+  },
+  {
+    "name": "Secrets management",
+    "aliases": []
+  },
+  {
+    "name": "Secure coding",
+    "aliases": []
+  },
+  {
+    "name": "Security auditing",
+    "aliases": []
+  },
+  {
+    "name": "Security monitoring",
+    "aliases": []
+  },
+  {
+    "name": "Selenium",
+    "aliases": []
+  },
+  {
+    "name": "Semantic search",
+    "aliases": []
+  },
+  {
+    "name": "Sentence Transformers",
+    "aliases": [
+      "sentence-transformers"
+    ]
+  },
+  {
+    "name": "Sentry",
+    "aliases": []
+  },
+  {
+    "name": "Serverless computing",
+    "aliases": []
+  },
+  {
+    "name": "Service discovery",
+    "aliases": []
+  },
+  {
+    "name": "SHAP",
+    "aliases": []
+  },
+  {
+    "name": "Shell scripting",
+    "aliases": []
+  },
+  {
+    "name": "Site reliability engineering",
+    "aliases": [
+      "SRE"
+    ]
+  },
+  {
+    "name": "Snowflake",
+    "aliases": []
+  },
+  {
+    "name": "Solidity",
+    "aliases": []
+  },
+  {
+    "name": "spaCy",
+    "aliases": []
+  },
+  {
+    "name": "Spring Boot",
+    "aliases": []
+  },
+  {
+    "name": "Spring Framework",
+    "aliases": []
+  },
+  {
+    "name": "Sprint planning",
+    "aliases": []
+  },
+  {
+    "name": "SQL",
+    "aliases": [
+      "Structured Query Language"
+    ]
+  },
+  {
+    "name": "SQLAlchemy",
+    "aliases": []
+  },
+  {
+    "name": "SQLite",
+    "aliases": []
+  },
+  {
+    "name": "Stakeholder management",
+    "aliases": []
+  },
+  {
+    "name": "Statistical analysis",
+    "aliases": []
+  },
+  {
+    "name": "Storybook",
+    "aliases": []
+  },
+  {
+    "name": "Strategic thinking",
+    "aliases": []
+  },
+  {
+    "name": "Stream processing",
+    "aliases": []
+  },
+  {
+    "name": "Supervised learning",
+    "aliases": []
+  },
+  {
+    "name": "Svelte",
+    "aliases": []
+  },
+  {
+    "name": "Swift",
+    "aliases": []
+  },
+  {
+    "name": "System administration",
+    "aliases": []
+  },
+  {
+    "name": "System design",
+    "aliases": []
+  },
+  {
+    "name": "T-SQL",
+    "aliases": [
+      "Transact-SQL"
+    ]
+  },
+  {
+    "name": "Tableau",
+    "aliases": []
+  },
+  {
+    "name": "Tailwind CSS",
+    "aliases": [
+      "TailwindCSS"
+    ]
+  },
+  {
+    "name": "TCP/IP",
+    "aliases": []
+  },
+  {
+    "name": "Team building",
+    "aliases": []
+  },
+  {
+    "name": "Teamwork",
+    "aliases": [
+      "Team collaboration"
+    ]
+  },
+  {
+    "name": "Technical writing",
+    "aliases": []
+  },
+  {
+    "name": "TensorFlow",
+    "aliases": []
+  },
+  {
+    "name": "Terraform",
+    "aliases": []
+  },
+  {
+    "name": "Test automation",
+    "aliases": [
+      "Automated testing"
+    ]
+  },
+  {
+    "name": "Test-driven development",
+    "aliases": [
+      "TDD"
+    ]
+  },
+  {
+    "name": "TF-IDF",
+    "aliases": [
+      "TFIDF"
+    ]
+  },
+  {
+    "name": "Threat modeling",
+    "aliases": [
+      "Threat modelling"
+    ]
+  },
+  {
+    "name": "Time management",
+    "aliases": []
+  },
+  {
+    "name": "Time series analysis",
+    "aliases": [
+      "Time-series analysis"
+    ]
+  },
+  {
+    "name": "TLS",
+    "aliases": [
+      "Transport Layer Security"
+    ]
+  },
+  {
+    "name": "Transaction management",
+    "aliases": []
+  },
+  {
+    "name": "Transfer learning",
+    "aliases": []
+  },
+  {
+    "name": "TypeScript",
+    "aliases": [
+      "TS"
+    ]
+  },
+  {
+    "name": "Ubuntu",
+    "aliases": []
+  },
+  {
+    "name": "Unit testing",
+    "aliases": [
+      "Unit tests",
+      "Unit test"
+    ]
+  },
+  {
+    "name": "unittest",
+    "aliases": []
+  },
+  {
+    "name": "Unsupervised learning",
+    "aliases": []
+  },
+  {
+    "name": "Usability testing",
+    "aliases": []
+  },
+  {
+    "name": "User research",
+    "aliases": []
+  },
+  {
+    "name": "User stories",
+    "aliases": [
+      "User story"
+    ]
+  },
+  {
+    "name": "Vagrant",
+    "aliases": []
+  },
+  {
+    "name": "VBA",
+    "aliases": [
+      "Visual Basic for Applications"
+    ]
+  },
+  {
+    "name": "Verbal communication",
+    "aliases": []
+  },
+  {
+    "name": "Vite",
+    "aliases": []
+  },
+  {
+    "name": "Vitest",
+    "aliases": []
+  },
+  {
+    "name": "VPN",
+    "aliases": [
+      "Virtual private network"
+    ]
+  },
+  {
+    "name": "Vue.js",
+    "aliases": [
+      "VueJS",
+      "Vue"
+    ]
+  },
+  {
+    "name": "Vulnerability management",
+    "aliases": []
+  },
+  {
+    "name": "Webpack",
+    "aliases": []
+  },
+  {
+    "name": "WebSockets",
+    "aliases": [
+      "WebSocket"
+    ]
+  },
+  {
+    "name": "Windows Server",
+    "aliases": []
+  },
+  {
+    "name": "Wireframing",
+    "aliases": []
+  },
+  {
+    "name": "Word embeddings",
+    "aliases": [
+      "Word embedding"
+    ]
+  },
+  {
+    "name": "Workshop facilitation",
+    "aliases": []
+  },
+  {
+    "name": "Written communication",
+    "aliases": []
+  },
+  {
+    "name": "XGBoost",
+    "aliases": []
+  },
+  {
+    "name": "Zustand",
+    "aliases": []
+  }
+]
