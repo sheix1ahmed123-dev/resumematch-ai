@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   color-scheme: light;
   --ink: #182e32;
   --muted: #496269;
@@ -48,3 +48,22 @@ footer { border-top: 1px solid var(--border); padding-block: 16px 28px; }
   main { padding-top: 24px; }
   .panel { padding: 16px; }
 }
+
+
+.form-actions { grid-column: 1 / -1; }
+#analyze-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  min-height: 44px; padding: 10px 20px; color: white; background: var(--accent);
+  border: 0; border-radius: 8px; font: inherit; font-weight: 650; cursor: pointer;
+}
+#analyze-button:disabled { opacity: .72; cursor: wait; }
+.analysis-status { margin: 14px 0; font-weight: 600; overflow-wrap: anywhere; }
+.analysis-status:empty { margin: 0; }
+.analysis-status.error { color: #992b25; }
+.spinner {
+  width: 1em; height: 1em; border: 2px solid #ffffff66;
+  border-top-color: white; border-radius: 50%; animation: spin .8s linear infinite;
+}
+.spinner[hidden] { display: none; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }

@@ -1,4 +1,4 @@
-﻿const form = document.querySelector("#match-form");
+const form = document.querySelector("#match-form");
 const fileInput = document.querySelector("#resume");
 const dropZone = document.querySelector("#drop-zone");
 const fileStatus = document.querySelector("#file-status");
@@ -37,6 +37,7 @@ dropZone.addEventListener("dragleave", () => dropZone.classList.remove("dragging
 dropZone.addEventListener("drop", (event) => {
   event.preventDefault();
   dropZone.classList.remove("dragging");
+  if (fileInput.disabled) return;
   const files = event.dataTransfer.files;
   if (files.length !== 1) {
     showFile(null, "Drop one PDF at a time.");
@@ -50,4 +51,81 @@ jobInput.addEventListener("input", () => {
   jobCount.textContent = `${jobInput.value.length.toLocaleString("en-US")} / 10,000`;
 });
 
-form.addEventListener("submit", (event) => event.preventDefault());
+
+const analyzeButton = document.querySelector("#analyze-button");
+const buttonLabel = document.querySelector("#button-label");
+const spinner = analyzeButton.querySelector(".spinner");
+const analysisStatus = document.querySelector("#analysis-status");
+
+function setStatus(message, isError = false) {
+  analysisStatus.classList.toggle("error", isError);
+  analysisStatus.textContent = message;
+}
+
+function setBusy(busy) {
+  analyzeButton.disabled = busy;
+  fileInput.disabled = busy;
+  jobInput.disabled = busy;
+  spinner.hidden = !busy;
+  buttonLabel.textContent = busy ? "Analyzing..." : "Analyze resume";
+  form.setAttribute("aria-busy", String(busy));
+}
+
+// Clear the previous result when the user changes either input.
+fileInput.addEventListener("change", () => setStatus(""));
+jobInput.addEventListener("input", () => setStatus(""));
+dropZone.addEventListener("drop", () => {
+  if (!fileInput.disabled) setStatus("");
+});
+
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  if (analyzeButton.disabled) return;
+
+  const file = fileInput.files[0];
+  const job = jobInput.value.trim();
+
+  if (!file) {
+    setStatus("Choose a PDF resume before analyzing.", true);
+    fileInput.focus();
+    return;
+  }
+  if (job.length < 50 || job.length > 10000) {
+    setStatus("Enter a job description between 50 and 10,000 characters.", true);
+    jobInput.focus();
+    return;
+  }
+
+  const data = new FormData();
+  data.append("resume", file);
+  data.append("job_description", job);
+
+  setStatus("Analyzing your resume...");
+  setBusy(true);
+
+  try {
+    const response = await fetch("/api/analyze", { method: "POST", body: data });
+    const result = await response.json().catch(() => null);
+
+    if (!response.ok) {
+      setStatus(result?.message || "Analysis failed. Please try again.", true);
+      return;
+    }
+    if (!result || !["full", "lightweight"].includes(result.mode)) {
+      setStatus("The server returned an unexpected response. Please try again.", true);
+      return;
+    }
+
+    if (result.score === null) {
+      setStatus(`Score unavailable (${result.mode} mode).`);
+    } else if (Number.isFinite(result.score)) {
+      setStatus(`Match score: ${result.score.toFixed(2)} / 100 (${result.mode} mode).`);
+    } else {
+      setStatus("The server returned an unreadable score. Please try again.", true);
+    }
+  } catch {
+    setStatus("Could not reach the server. Check that it is running and try again.", true);
+  } finally {
+    setBusy(false);
+  }
+});

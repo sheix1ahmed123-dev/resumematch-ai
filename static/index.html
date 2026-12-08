@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -11,7 +11,7 @@
   <header class="site-header"><span class="brand">ResumeMatch AI</span></header>
   <main>
     <h1>Compare your resume with a job description</h1>
-    <form id="match-form">
+    <form id="match-form" novalidate>
       <section class="panel" aria-labelledby="resume-heading">
         <h2 id="resume-heading">Your resume</h2>
         <div id="drop-zone" class="drop-zone">
@@ -34,7 +34,14 @@
           <span id="job-count">0 / 10,000</span>
         </div>
       </section>
+      <div class="form-actions">
+        <button type="submit" id="analyze-button">
+          <span class="spinner" hidden aria-hidden="true"></span>
+          <span id="button-label">Analyze resume</span>
+        </button>
+      </div>
     </form>
+    <p id="analysis-status" class="analysis-status" role="status" aria-live="polite"></p>
     <p class="privacy">Files are processed in memory and not stored.</p>
   </main>
   <footer>The match score measures keyword and semantic similarity. It is not a prediction
