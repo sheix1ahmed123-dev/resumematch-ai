@@ -61,3 +61,16 @@
 1. Step 3.1: build and serve the responsive upload form with accessible labels, PDF preview and job-description counter.
 2. Step 3.2: connect the form to POST /api/analyze with loading, disabled-submit and inline errors.
 3. Step 3.3: render score components, chart, matched/missing skills and prioritized suggestions.
+
+## Phase 4 handoff
+This update supersedes the earlier progress and next-actions sections.
+- Phase 3 steps 3.1 to 3.4 verified. Upload, API integration, dashboard, theme and print report work in the tested browser.
+- Fake sample in lightweight mode: 39.12/100. Editing the job hides stale results.
+- Step 3.5 DEFERRED by developer request until all other phases are finished.
+- Already checked: 375 px browser view selected; keyboard activated Analyze and showed the expected short-job error.
+- Still pending: keyboard file selection, keyboard print, and final narrow-screen layout check.
+- Progress: 21/30 complete; 9 remaining, including the deferred step.
+- Current phase: Phase 4. Deadline: 13 December 2026.
+- Decision: use a lightweight Docker image for the initial Render deployment.
+- Last full pytest result: 95 passed, 1 warning. Docker build and live deployment are unverified.
+- Next 3 actions: prepare deployment files, verify a container build and HTTP response, then run fresh-environment and regression checks.

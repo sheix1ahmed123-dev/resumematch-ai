@@ -1,4 +1,4 @@
-﻿const dashboard = document.querySelector("#results");
+const dashboard = document.querySelector("#results");
 const numberLabel = new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 });
 const sectionLabels = {
   skills: "Skills",
@@ -68,6 +68,25 @@ function renderComponents(components) {
   }
 }
 
+function chartThemeColors() {
+  const dark = document.documentElement.dataset.theme === "dark";
+  return {
+    text: dark ? "#dcebe6" : "#405651",
+    grid: dark ? "#38514a" : "#dce5e1",
+    bar: dark ? "#6ed4b3" : "#177c68",
+  };
+}
+
+window.addEventListener("resumematch-theme-change", () => {
+  if (!sectionChart) return;
+  const colors = chartThemeColors();
+  sectionChart.data.datasets[0].backgroundColor = colors.bar;
+  sectionChart.options.scales.x.ticks.color = colors.text;
+  sectionChart.options.scales.y.ticks.color = colors.text;
+  sectionChart.options.scales.x.grid.color = colors.grid;
+  sectionChart.update("none");
+});
+
 function renderSections(scores) {
   const values = document.querySelector("#section-values");
   const canvas = document.querySelector("#section-chart");
@@ -89,11 +108,12 @@ function renderSections(scores) {
   canvas.parentElement.hidden = !window.Chart || !data.length;
   if (canvas.parentElement.hidden) return;
 
+  const colors = chartThemeColors();
   sectionChart = new window.Chart(canvas, {
     type: "bar",
     data: {
       labels,
-      datasets: [{ data, backgroundColor: "#177c68", borderRadius: 5 }],
+      datasets: [{ data, backgroundColor: colors.bar, borderRadius: 5 }],
     },
     options: {
       indexAxis: "y",
@@ -101,7 +121,10 @@ function renderSections(scores) {
       maintainAspectRatio: false,
       animation: !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
       plugins: { legend: { display: false } },
-      scales: { x: { min: 0, max: 100 }, y: { grid: { display: false } } },
+      scales: {
+        x: { min: 0, max: 100, ticks: { color: colors.text }, grid: { color: colors.grid } },
+        y: { ticks: { color: colors.text }, grid: { display: false } },
+      },
     },
   });
 }

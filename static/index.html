@@ -6,11 +6,15 @@
   <title>ResumeMatch AI</title>
   <link rel="stylesheet" href="/static/css/style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="/static/js/theme.js" defer></script>
   <script src="/static/js/dashboard.js" defer></script>
   <script src="/static/js/app.js" defer></script>
 </head>
 <body>
-  <header class="site-header"><span class="brand">ResumeMatch AI</span></header>
+  <header class="site-header">
+    <span class="brand">ResumeMatch AI</span>
+    <button type="button" id="theme-toggle" aria-pressed="false">Dark mode</button>
+  </header>
   <main>
     <h1>Compare your resume with a job description</h1>
     <form id="match-form" novalidate>
@@ -46,7 +50,10 @@
     <p id="analysis-status" class="analysis-status" role="status" aria-live="polite"></p>
     <p class="privacy">Files are processed in memory and not stored.</p>
     <section id="results" aria-labelledby="results-title" hidden>
-      <h2 id="results-title">Match results</h2>
+      <div class="results-heading">
+        <h2 id="results-title">Match results</h2>
+        <button type="button" id="print-report">Download report</button>
+      </div>
       <div class="result-grid">
         <section class="panel">
           <h3>Overall match</h3>
