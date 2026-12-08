@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: resumematch-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/ready
+    envVars:
+      - key: RESUMEMATCH_MODE
+        value: lightweight

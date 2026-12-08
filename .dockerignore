@@ -1,0 +1,10 @@
+# Only send files the Docker build actually needs.
+**
+!Dockerfile
+!requirements.txt
+!app/
+!app/**
+!static/
+!static/**
+**/__pycache__/
+**/*.pyc
