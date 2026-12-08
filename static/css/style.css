@@ -67,3 +67,46 @@ footer { border-top: 1px solid var(--border); padding-block: 16px 28px; }
 .spinner[hidden] { display: none; }
 @keyframes spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }
+
+
+/* Results dashboard */
+@property --fill {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+#results { margin: 30px 0; }
+#results-title { font-size: 1.65rem; }
+.result-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.result-grid h3 { margin: 0 0 14px; font-size: 1.1rem; }
+#score-ring {
+  width: 140px; height: 140px; border-radius: 50%; padding: 12px;
+  background: conic-gradient(var(--accent) var(--fill), #dfeae5 0);
+  transition: --fill .65s ease-out;
+}
+.ring-center {
+  height: 100%; display: grid; align-content: center; justify-items: center;
+  background: white; border-radius: 50%; color: var(--ink);
+}
+#score-value { font-size: 2rem; line-height: 1.1; }
+.ring-center span, #result-mode { color: var(--muted); }
+#result-mode { margin-bottom: 0; }
+.table-wrap { overflow-x: auto; }
+.breakdown { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.breakdown th, .breakdown td { padding: 9px 5px; text-align: left; border-bottom: 1px solid var(--border); }
+.breakdown thead { color: var(--muted); font-size: .85rem; }
+.chart-box { position: relative; height: 160px; }
+#section-values { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; }
+#section-values dd { margin: 0; text-align: right; }
+.chip-list { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.skill-chip, .priority { border-radius: 16px; padding: 4px 10px; font-size: .87rem; }
+.matched, .low { background: #dff3e9; color: #16543d; }
+.missing, .high { background: #fbe6e3; color: #852d25; }
+.medium { background: #fff0ce; color: #6b480a; }
+.suggestions-panel { grid-column: 1 / -1; }
+#suggestions { padding: 0; margin: 0; list-style: none; }
+#suggestions li + li { border-top: 1px solid var(--border); margin-top: 12px; padding-top: 12px; }
+#suggestions strong { margin-left: 8px; }
+#suggestions p { color: var(--muted); margin: 6px 0 0; }
+@media (max-width: 680px) { .result-grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { #score-ring { transition: none; } }

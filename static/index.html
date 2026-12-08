@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ResumeMatch AI</title>
   <link rel="stylesheet" href="/static/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="/static/js/dashboard.js" defer></script>
   <script src="/static/js/app.js" defer></script>
 </head>
 <body>
@@ -43,6 +45,40 @@
     </form>
     <p id="analysis-status" class="analysis-status" role="status" aria-live="polite"></p>
     <p class="privacy">Files are processed in memory and not stored.</p>
+    <section id="results" aria-labelledby="results-title" hidden>
+      <h2 id="results-title">Match results</h2>
+      <div class="result-grid">
+        <section class="panel">
+          <h3>Overall match</h3>
+          <div id="score-ring">
+            <div class="ring-center"><strong id="score-value"></strong><span>out of 100</span></div>
+          </div>
+          <p id="result-mode"></p>
+        </section>
+        <section class="panel">
+          <h3>How your score adds up</h3>
+          <div class="table-wrap"><table class="breakdown">
+            <thead><tr><th>Component</th><th>Value</th><th>Weight</th><th>Points</th></tr></thead>
+            <tbody id="component-rows"></tbody>
+          </table></div>
+        </section>
+        <section class="panel">
+          <h3>Section scores</h3>
+          <div class="chart-box"><canvas id="section-chart" aria-hidden="true"></canvas></div>
+          <dl id="section-values"></dl>
+        </section>
+        <section class="panel">
+          <h3>Matched skills</h3>
+          <div id="matched-skills" class="chip-list"></div>
+          <h3>Missing from resume text</h3>
+          <div id="missing-skills" class="chip-list"></div>
+        </section>
+        <section class="panel suggestions-panel">
+          <h3>Improvement suggestions</h3>
+          <ul id="suggestions"></ul>
+        </section>
+      </div>
+    </section>
   </main>
   <footer>The match score measures keyword and semantic similarity. It is not a prediction
     of hiring outcomes and has not been validated against recruiter decisions.</footer>

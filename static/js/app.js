@@ -58,6 +58,7 @@ const spinner = analyzeButton.querySelector(".spinner");
 const analysisStatus = document.querySelector("#analysis-status");
 
 function setStatus(message, isError = false) {
+  clearDashboard();
   analysisStatus.classList.toggle("error", isError);
   analysisStatus.textContent = message;
 }
@@ -118,8 +119,10 @@ form.addEventListener("submit", async (event) => {
 
     if (result.score === null) {
       setStatus(`Score unavailable (${result.mode} mode).`);
+      renderDashboard(result);
     } else if (Number.isFinite(result.score)) {
-      setStatus(`Match score: ${result.score.toFixed(2)} / 100 (${result.mode} mode).`);
+      setStatus(`Analysis complete (${result.mode} mode).`);
+      renderDashboard(result);
     } else {
       setStatus("The server returned an unreadable score. Please try again.", true);
     }
