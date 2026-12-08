@@ -1,57 +1,63 @@
 # ResumeMatch AI - Project State
 
-## Current phase and progress
-- Phase 0: 5/5 complete. Phase 1: 6/6 complete.
-- Project: 11/30 steps complete, 19 remaining.
-- Phase sizes: 5, 6, 6, 5, 5, 3. Next step: Phase 2, step 2.1.
-- Last verified: 8 December 2026. Submission deadline: 13 December 2026.
+## Progress
+- Verified on 8 December 2026. Deadline: 13 December 2026.
+- Phase 0: 5/5. Phase 1: 6/6. Phase 2: 6/6.
+- Project: 17/30 steps complete, 13 remaining.
+- Next: Phase 3, step 3.1, after developer confirmation.
 
 ## Working method
-- Chat-only guidance in Roman Urdu with simple English.
-- Give complete PowerShell commands and file contents. Verify results from pasted output.
-- PowerShell 1 runs the server. PowerShell 2 is for setup, tests and Git.
-- Report phase and project counts at each step end. Confirm phase boundaries.
+- Chat-only. Give complete commands and file contents in Roman Urdu with simple English.
+- PowerShell 1 runs Uvicorn. PowerShell 2 runs setup, tests and Git.
+- Verify pasted results. Report step number and remaining phase/project counts.
+- Confirm phase boundaries. Extraction approval was delegated and granted in Phase 1.
 
 ## Environment
-- Windows 11, CPU only, Python 3.10.11 in .venv.
+- Windows 11, CPU only. Python 3.10.11 in .venv. Git 2.56.1.windows.2. VS Code 1.149.0.
 - Project root: C:\Users\hp\OneDrive\Desktop\resumematch-ai
-- Git 2.56.1.windows.2, branch main. VS Code 1.149.0.
 - Initial check: 211.4 GB disk free, 15.6 GB RAM total, 4.5 GB available.
+- Local model cache: .venv/model-cache. Full mode needs the cached model.
+- Runtime flag: RESUMEMATCH_MODE=full or lightweight. Default is full.
 
 ## Decisions log
-- 2026-12-08: Use local commits and upload to a private GitHub repository near the end.
-- 2026-12-08: Supervisor has specified no compulsory submission format.
-- 2026-12-08: Pin installed dependencies by phase. Keep personal resumes and secrets out of Git.
-- 2026-12-08: Parse PDFs in memory. Limit PDFs to 5 MiB and 10 pages.
-- 2026-12-08: Preserve original text, clean a separate copy, and keep technical punctuation.
-- 2026-12-08: Validate job descriptions at 50 to 10,000 characters with a lightweight English heuristic.
-- 2026-12-08: Use canonical skill names with aliases and spaCy PhraseMatcher.
-- 2026-12-08: Developer delegated the extraction approval decision. Reviewer approved the displayed synthetic sample output. Extraction gate passed.
+- 2026-12-08: Keep local commits and upload to private GitHub near the end. Supervisor has no compulsory submission format.
+- 2026-12-08: Keep secrets and personal resumes out of Git. Use synthetic fixtures.
+- 2026-12-08: Process uploads in memory. PDF cap is 5 MiB and 10 pages. Job text length is 50 to 10,000 characters.
+- 2026-12-08: Use 390 canonical skills and 139 aliases with spaCy PhraseMatcher.
+- 2026-12-08: Full weights are 40% TF-IDF, 40% semantic, 20% skills. Lightweight keeps the 40:20 ratio.
+- 2026-12-08: Unavailable components receive no weight. A computed zero retains its weight. Displayed component points sum to the final score.
+- 2026-12-08: Load models once per server process. Lightweight skips the semantic model.
+- 2026-12-08: The score measures heuristic similarity. It has not been validated against recruiter decisions.
 
-## Files completed
-- Root: .gitignore, .gitattributes, PROJECT_STATE.md, requirements.txt.
-- API and configuration: app/main.py, app/config.py.
-- Services: app/services/pdf_parser.py, text_cleaner.py, section_detector.py, job_validator.py and skill_extractor.py.
-- Catalog: app/data/skills.json, with 390 canonical skills and 139 aliases.
-- Synthetic samples: samples/fake_resume.pdf and samples/sample_job_description.txt.
-- Tests: tests/test_pdf_parser.py, test_text_cleaner.py, test_section_detector.py, test_job_validator.py and test_skill_extractor.py.
+## Completed files and features
+- Root: requirements.txt, .gitignore, .gitattributes and PROJECT_STATE.md.
+- API: app/main.py, app/config.py, app/analyze_route.py and app/models/schemas.py.
+- Services: PDF parsing, text cleaning, section detection, job validation, skill extraction, scoring, score breakdown, match analysis, suggestions and analysis orchestration.
+- Data: app/data/skills.json, samples/fake_resume.pdf and samples/sample_job_description.txt.
+- Endpoints: GET /api/health, GET /api/ready, POST /api/analyze and generated /docs.
+- Tests include parser, cleaner, sections, job validation, skills, scoring, suggestions, API, privacy and tests/test_scoring_sanity.py.
+- Verified API checkpoint commit: f4a6999.
 
 ## Verified results
-- Local GET /api/health: HTTP 200, body {"status":"ok"}. GET /docs: HTTP 200.
-- spaCy 3.8.18 and en_core_web_sm 3.8.0 loaded locally. pip check passed.
-- Full test run: 35 passed in 5.29s. No failures in that run.
-- Synthetic extraction review: 1 PDF page, 5 correctly assigned sections, 215-character job description.
-- Resume skills: .NET, C#, C++, Git, Node.js, Python, SQL.
-- Shared skills: Python, SQL. Job-description-only skills: Data quality, Docker.
-- Step 1.4 commit: f412b37. Use git log -1 --oneline to verify the Phase 1 checkpoint commit.
+- Fake sample: Python and SQL matched. Docker and Data quality detected only in the job. Education score unavailable because the job specified no degree.
+- Sample score: lightweight 39.12; full 49.00. Both breakdowns reproduced their scores.
+- Startup observed in one lifespan check: lightweight 1.21s; full 16.26s. First model load including download was 32.87s.
+- Local upload tests covered success, wrong content, image-only PDF, empty job, size limits, safe errors, captured logs and in-memory spooling on the tested fixture.
+- Sanity set: 9 role pairs, 1 skills-removed variant and 3 invalid pairs.
+- Lightweight good/partial/unrelated: Python 52.28/17.99/3.48; data 61.91/18.27/5.80; frontend 58.14/17.02/3.35.
+- Full good/partial/unrelated: Python 62.62/26.14/3.09; data 67.35/28.83/7.08; frontend 68.18/25.99/5.20.
+- Removing FastAPI and PostgreSQL: lightweight 52.28 to 22.79; full 62.62 to 39.25.
+- Sanity run: 11 passed in 24.92s. Full suite with RUN_FULL_MODEL_TESTS=1: 95 passed, 1 warning in 30.21s.
+- Warning: FastAPI dependency uses a deprecated OpenTelemetry import. No failed tests in that run.
 
-## Pending verification
-- Scoring, semantic model startup, suggestions, upload API, frontend and deployment are pending.
-- Fresh-environment reinstall, latency and memory measurements are pending.
-- Synthetic extraction review is complete. Performance on diverse real resumes is unverified.
-- No open question blocks Phase 2. Await developer confirmation to start it.
+## Pending and unverified
+- Frontend, browser end-to-end checks, report printing, screenshots and demo GIF.
+- Fresh Windows reinstall, Docker build, hosting memory fit and deployment logs.
+- Endpoint latency p50/p95 and memory on approximately 20 requests.
+- README, model notes, saved OpenAPI JSON, private GitHub upload and live deployment.
+- No open technical question blocks Phase 3. Await developer confirmation.
 
 ## Next 3 actions
-1. Step 2.1: implement TF-IDF cosine similarity and skill overlap with tests.
-2. Step 2.2: explain download size and CPU startup expectations before installing and loading all-MiniLM-L6-v2.
-3. Step 2.3: implement configurable full/lightweight scores, section breakdowns and numerical decomposition tests.
+1. Step 3.1: build and serve the responsive upload form with accessible labels, PDF preview and job-description counter.
+2. Step 3.2: connect the form to POST /api/analyze with loading, disabled-submit and inline errors.
+3. Step 3.3: render score components, chart, matched/missing skills and prioritized suggestions.
