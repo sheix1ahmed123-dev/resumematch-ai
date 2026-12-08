@@ -1,4 +1,7 @@
 from contextlib import asynccontextmanager
+from pathlib import Path
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from typing import Literal
 
 import spacy
@@ -80,3 +83,12 @@ def readiness(request: Request, response: Response) -> ReadyResponse:
 
 
 app.include_router(analyze_router)
+
+
+STATIC_DIR = Path(__file__).resolve().parents[1] / "static"
+app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
+
+
+@app.get("/", include_in_schema=False)
+def homepage():
+    return FileResponse(STATIC_DIR / "index.html")

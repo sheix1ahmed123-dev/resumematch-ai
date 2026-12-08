@@ -1,0 +1,50 @@
+﻿:root {
+  color-scheme: light;
+  --ink: #182e32;
+  --muted: #496269;
+  --accent: #096755;
+  --border: #c7d8d3;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f5f8f6;
+  color: var(--ink);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.site-header { background: #123c36; color: white; padding: 16px max(5vw, 20px); }
+.brand { font-size: 1.15rem; font-weight: 700; }
+main, footer { width: min(960px, 92%); margin-inline: auto; }
+main { padding-block: 38px 12px; }
+h1 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.12; margin: 0 0 26px; }
+h2 { font-size: 1.15rem; margin: 0 0 14px; }
+form { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); gap: 16px; }
+.panel { min-width: 0; padding: 22px; background: white; border: 1px solid var(--border); border-radius: 14px; }
+.drop-zone { padding: 18px; border: 2px dashed #77a696; border-radius: 9px; background: #f6fbf8; }
+.drop-zone.dragging { border-color: var(--accent); background: #def3e9; }
+.drop-zone label { font-weight: 650; }
+.drop-zone p, .status, .field-meta, footer { color: var(--muted); font-size: .92rem; }
+input[type="file"] { display: block; max-width: 100%; font: inherit; font-size: .9rem; }
+input::file-selector-button {
+  background: var(--accent); color: white; border: 0; border-radius: 6px;
+  padding: 8px 12px; margin-right: 8px; cursor: pointer;
+}
+textarea {
+  display: block; width: 100%; padding: 12px; resize: vertical; min-height: 150px;
+  font: inherit; color: var(--ink); border: 1px solid #809991; border-radius: 7px;
+}
+:focus-visible { outline: 3px solid #176da1; outline-offset: 3px; }
+.field-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; margin-top: 8px; }
+.status { margin-bottom: 0; overflow-wrap: anywhere; }
+.status.error { color: #992b25; }
+.privacy { color: var(--accent); }
+footer { border-top: 1px solid var(--border); padding-block: 16px 28px; }
+@media (max-width: 680px) {
+  form { grid-template-columns: 1fr; }
+  main { padding-top: 24px; }
+  .panel { padding: 16px; }
+}
