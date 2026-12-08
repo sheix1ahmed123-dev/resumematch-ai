@@ -1,59 +1,49 @@
 # ResumeMatch AI - Project State
 
-## Current phase and progress
-- Deadline: 13 December 2026. Last verified session: 8 December 2026.
-- Phase 0: 5/5 complete.
-- Phase 1: steps 1.1, 1.2 and 1.3 complete. Next step: 1.4.
-- Project: 8/30 steps complete, 22 remaining.
-- Phase sizes: Phase 0 = 5, Phase 1 = 6, Phase 2 = 6, Phase 3 = 5, Phase 4 = 5, Phase 5 = 3.
+## Current phase
+- Phase 0: 5/5 complete. Phase 1: 4/6 complete. Project: 9/30 complete, 21 remaining.
+- Last verified on 8 December 2026. Submission deadline: 13 December 2026.
+- Next step: 1.5A, install spaCy and verify the English model.
 
 ## Working method
-- Chat-only guidance in Roman Urdu mixed with simple English.
-- Give full PowerShell blocks or complete file contents. Verify results from pasted output.
-- PowerShell 1 is for the local server. PowerShell 2 is for setup, tests and Git.
-- At each step end, report the step number and phase/project counts.
-- Wait for phase-boundary confirmation. Wait for "extraction approved" before building the scorer.
+- Chat-only, Roman Urdu with simple English. Give complete commands and file contents.
+- PowerShell 1 runs the server. PowerShell 2 is for setup, tests and Git.
+- Verify pasted output before marking steps complete. Report phase and project counts.
+- Stop for "extraction approved" before building the scorer.
 
 ## Environment
-- Windows 11, CPU-only. Python 3.10.11 in .venv.
-- Project root: C:\Users\hp\OneDrive\Desktop\resumematch-ai
-- Git 2.56.1.windows.2, branch main. VS Code 1.149.0 x64.
-- Initial check: 211.4 GB disk free, 15.6 GB total RAM, 4.5 GB available.
+- Windows 11, CPU only, Python 3.10.11 in .venv, Git 2.56.1.windows.2, VS Code 1.149.0.
+- Project: C:\Users\hp\OneDrive\Desktop\resumematch-ai
+- Initial resources: 211.4 GB disk free, 15.6 GB RAM total, 4.5 GB available.
 
 ## Decisions log
-- 2026-12-08: Use the Desktop project folder requested by the developer.
-- 2026-12-08: Keep local commits during development and upload to private GitHub near the end.
-- 2026-12-08: Supervisor has specified no compulsory submission format.
-- 2026-12-08: Pin installed dependency versions by phase.
-- 2026-12-08: Keep personal resumes and secrets out of Git. Use synthetic samples for tests.
-- 2026-12-08: Parse PDF bytes in memory and preserve page boundaries for later cleaning.
-- 2026-12-08: Enforce the requested 5 MB limit as 5 * 1024 * 1024 bytes. Use a configurable 10-page cap.
+- 2026-12-08: Use the Desktop project folder, local commits and private GitHub upload near the end.
+- 2026-12-08: Supervisor has no compulsory submission format.
+- 2026-12-08: Pin dependencies by phase. Use synthetic samples and keep secrets and personal resumes out of Git.
+- 2026-12-08: Parse PDFs in memory with 5 MiB and 10-page limits. Preserve original text and page boundaries.
+- 2026-12-08: Keep technical punctuation for skill matching. Use a lightweight English heuristic for job descriptions.
 
-## Files completed
-- .gitignore and PROJECT_STATE.md.
-- requirements.txt: installed versions pinned, including FastAPI 0.162.5, Pydantic 2.14.4, Uvicorn 0.54.0, pdfplumber 0.11.10 and pytest 9.2.0.
-- app/main.py: typed GET /api/health response.
-- app/config.py: PDF size and page limits.
-- app/services/pdf_parser.py: in-memory extraction and input errors.
-- samples/fake_resume.pdf and samples/sample_job_description.txt: synthetic inputs.
-- tests/test_pdf_parser.py: seven parser cases.
+## Completed files
+- Root: .gitignore, .gitattributes, PROJECT_STATE.md, requirements.txt.
+- API and config: app/main.py, app/config.py.
+- Services: pdf_parser.py, text_cleaner.py, section_detector.py, job_validator.py in app/services/.
+- Samples: samples/fake_resume.pdf and samples/sample_job_description.txt.
+- Tests: test_pdf_parser.py, test_text_cleaner.py, test_section_detector.py, test_job_validator.py in tests/.
 
 ## Verified results
-- Phase 0 commits: 8df615b and f945a25.
-- GET /api/health: HTTP 200, body {"status":"ok"}. GET /docs: HTTP 200.
-- pip check: No broken requirements found.
-- Fake PDF: 1 page. Sample job description: 215 characters.
-- Extracted skills line: Python, SQL, Git, C++, C#, .NET, Node.js
-- Parser test run: 7 passed in 0.46s on Windows with Python 3.10.11.
-- Cases passed: valid resume, empty file, wrong type, corrupt PDF, oversized file, image-only PDF and page limit.
+- Local GET /api/health returned HTTP 200 and {"status":"ok"}. GET /docs returned HTTP 200.
+- Synthetic PDF: 1 page. Job description: 215 characters.
+- Fake resume skills line preserved C++, C#, .NET and Node.js. All five sections detected.
+- Step 1.4 test run: 28 passed in 0.80s. No failures.
+- Job-description length tests passed at 49, 50, 10000 and 10001 characters.
+- Previous commits include 8df615b, f945a25, f859fc1 and 318c1f7.
 
-## Pending verification and open questions
-- Extraction approval is pending. Text cleaning, sections and skill matching still need implementation and review.
-- API upload validation, fresh-environment installation and deployment have not been tested.
-- The scorer, frontend and GitHub upload are pending.
-- No open question blocks step 1.4.
+## Pending verification
+- spaCy setup, skill extraction, extraction approval, scoring and API upload workflow are pending.
+- Fresh installation, frontend, private GitHub upload and deployment are pending.
+- No open question blocks Step 1.5.
 
 ## Next 3 actions
-1. Step 1.4: implement and test text cleaning, section detection and job-description validation.
-2. Step 1.5: add spaCy skill matching, 300+ canonical skills with aliases and matching tests.
-3. Step 1.6: display the synthetic sample extraction and wait for "extraction approved".
+1. Install spaCy and verify en_core_web_sm in the project environment.
+2. Build the 300+ skill catalog and alias matcher, then test punctuation, plurals and multi-word skills.
+3. Review synthetic extraction output and wait for "extraction approved".
