@@ -50,6 +50,7 @@ pydantic_core==2.50.5
 Pygments==2.21.0
 pypdfium2==5.15.2
 pytest==9.2.0
+python-multipart==0.0.32
 PyYAML==6.0.4
 regex==2026.9.29
 requests==2.34.2
