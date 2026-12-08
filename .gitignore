@@ -1,0 +1,18 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Personal resumes and PDF uploads
+private-resumes/
+*.pdf
+
+# Only this synthetic sample PDF belongs in Git
+!/samples/fake_resume.pdf
