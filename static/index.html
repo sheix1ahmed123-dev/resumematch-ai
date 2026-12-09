@@ -5,68 +5,101 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ResumeMatch AI</title>
   <link rel="stylesheet" href="/static/css/style.css">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
-  <script src="/static/js/theme.js" defer></script>
-  <script src="/static/js/dashboard.js" defer></script>
-  <script src="/static/js/app.js" defer></script>
+  <link rel="stylesheet" href="/static/css/reference.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script defer src="/static/js/theme.js"></script>
+  <script defer src="/static/js/dashboard.js"></script>
+  <script defer src="/static/js/app.js"></script>
+  <script defer src="/static/js/report-view.js"></script>
 </head>
 <body>
   <header class="site-header">
-    <span class="brand">ResumeMatch AI</span>
-    <button type="button" id="theme-toggle" aria-pressed="false">Dark mode</button>
+    <span class="brand">
+      <span class="brand-icon" aria-hidden="true">&#9707;</span>
+      <span>ResumeMatch <b>AI</b></span>
+    </span>
+    <nav aria-label="Page navigation">
+      <a href="#features">How it works</a>
+      <a href="#privacy">Privacy</a>
+      <button type="button" id="theme-toggle" aria-pressed="false">Dark mode</button>
+    </nav>
   </header>
-  <main>
-    <h1>Compare your resume with a job description</h1>
-    <form id="match-form" novalidate>
-      <section class="panel" aria-labelledby="resume-heading">
-        <h2 id="resume-heading">Your resume</h2>
-        <div id="drop-zone" class="drop-zone">
-          <label for="resume">Choose a PDF</label>
-          <p id="file-help">Or drop it here. Up to 5 MiB and 10 pages.</p>
-          <input id="resume" name="resume" type="file" accept=".pdf,application/pdf"
-                 aria-describedby="file-help file-status" required>
-        </div>
-        <p id="file-status" class="status" role="status">No file selected.</p>
-      </section>
 
-      <section class="panel" aria-labelledby="job-heading">
-        <h2 id="job-heading"><label for="job-description">Job description</label></h2>
-        <textarea id="job-description" name="job_description" rows="9"
-                  minlength="50" maxlength="10000" required
-                  aria-describedby="job-help job-count"
-                  placeholder="Paste the role description and requirements here."></textarea>
-        <div class="field-meta">
-          <span id="job-help">Minimum 50 characters</span>
-          <span id="job-count">0 / 10,000</span>
-        </div>
-      </section>
-      <div class="form-actions">
-        <button type="submit" id="analyze-button">
-          <span class="spinner" hidden aria-hidden="true"></span>
-          <span id="button-label">Analyze resume</span>
-        </button>
+  <main>
+    <div id="analyze-view">
+      <div class="intro">
+        <span class="intro-tag">&#10023; &nbsp; Resume vs. job description</span>
+        <h1>Know exactly how well your<br>resume fits the job</h1>
+        <p>Upload your resume, paste a job description, and get a match score<br class="wide-break">
+          with the skills you cover and the gaps to close.</p>
       </div>
-    </form>
+
+      <form id="match-form" novalidate>
+        <section class="input-panel" aria-labelledby="resume-heading">
+          <h2 id="resume-heading"><span class="step">1</span> Your resume</h2>
+          <div id="drop-zone" class="drop-zone">
+            <span class="upload-icon" aria-hidden="true">&#8593;</span>
+            <label for="resume">Choose a PDF</label>
+            <span class="drop-hint">or drop it here</span>
+            <span id="file-help">PDF only &middot; up to 5 MiB and 10 pages</span>
+            <input id="resume" name="resume" type="file" accept=".pdf,application/pdf"
+                   aria-describedby="file-help file-status" required>
+          </div>
+          <p id="file-status" class="status" role="status">No file selected.</p>
+        </section>
+
+        <section class="input-panel" aria-labelledby="job-heading">
+          <div class="field-heading">
+            <h2 id="job-heading"><span class="step">2</span> <label for="job-description">Job description</label></h2>
+            <span id="job-count">0 / 10,000</span>
+          </div>
+          <textarea id="job-description" name="job_description" minlength="50"
+                    maxlength="10000" required aria-describedby="job-help job-count"
+                    placeholder="Paste the full job description here..."></textarea>
+          <p id="job-help" class="status">Minimum 50 characters</p>
+        </section>
+
+        <div class="form-actions">
+          <p id="privacy">Files are processed in memory and not stored.</p>
+          <button type="submit" id="analyze-button">
+            <span class="spinner" hidden aria-hidden="true"></span>
+            <span id="button-label">Analyze resume</span>
+            <span aria-hidden="true">&#8594;</span>
+          </button>
+        </div>
+      </form>
+
+      <div id="features">
+        <div><i aria-hidden="true">&#9906;</i><div><h3>Keyword + semantic match</h3><p>Compare key terms, with meaning-based matching in full mode.</p></div></div>
+        <div><i aria-hidden="true">&#9636;</i><div><h3>Section-by-section scores</h3><p>See how your skills, experience and education compare with the role.</p></div></div>
+        <div><i aria-hidden="true">&#10023;</i><div><h3>Clear improvement tips</h3><p>Find missing skills and practical ways to strengthen your resume.</p></div></div>
+      </div>
+    </div>
+
     <p id="analysis-status" class="analysis-status" role="status" aria-live="polite"></p>
-    <p class="privacy">Files are processed in memory and not stored.</p>
+
     <section id="results" aria-labelledby="results-title" hidden>
       <div class="results-heading">
-        <h2 id="results-title">Match results</h2>
-        <button type="button" id="print-report">Download report</button>
+        <div><p id="report-file"></p><h2 id="results-title" tabindex="-1">Your resume match report</h2></div>
+        <div class="report-actions">
+          <button type="button" id="another-resume">Analyze another resume</button>
+          <button type="button" id="print-report">Download report</button>
+        </div>
       </div>
+
       <div class="result-grid">
-        <section class="panel">
-          <h3>Overall match</h3>
-          <div id="score-ring">
-            <div class="ring-center"><strong id="score-value"></strong><span>out of 100</span></div>
-          </div>
+        <section class="panel overall">
+          <h3>Overall match score</h3>
+          <div id="score-ring"><div class="ring-center"><strong id="score-value"></strong><span>out of 100</span></div></div>
           <p id="result-mode"></p>
         </section>
-        <section class="panel">
+        <section class="panel components">
           <h3>How your score adds up</h3>
+          <p class="caption">Each component is weighted, then summed into your final score.</p>
           <div class="table-wrap"><table class="breakdown">
             <thead><tr><th>Component</th><th>Value</th><th>Weight</th><th>Points</th></tr></thead>
             <tbody id="component-rows"></tbody>
+            <tfoot><tr><th scope="row" colspan="3">Total score</th><td id="score-total"></td></tr></tfoot>
           </table></div>
         </section>
         <section class="panel">
@@ -76,18 +109,20 @@
         </section>
         <section class="panel">
           <h3>Matched skills</h3>
+          <p class="caption">Skills from the job description detected in your resume.</p>
           <div id="matched-skills" class="chip-list"></div>
+        </section>
+        <section class="panel">
           <h3>Missing from resume text</h3>
+          <p class="caption">Skills mentioned in the job description with no matching resume phrase.</p>
           <div id="missing-skills" class="chip-list"></div>
         </section>
         <section class="panel suggestions-panel">
-          <h3>Improvement suggestions</h3>
-          <ul id="suggestions"></ul>
+          <h3>Improvement suggestions</h3><ul id="suggestions"></ul>
         </section>
       </div>
     </section>
   </main>
-  <footer>The match score measures keyword and semantic similarity. It is not a prediction
-    of hiring outcomes and has not been validated against recruiter decisions.</footer>
+  <footer>The match score measures keyword and semantic similarity. It is not a prediction of hiring outcomes and has not been validated against recruiter decisions.</footer>
 </body>
 </html>

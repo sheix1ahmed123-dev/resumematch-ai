@@ -69,11 +69,11 @@ function renderComponents(components) {
 }
 
 function chartThemeColors() {
-  const dark = document.documentElement.dataset.theme === "dark";
+  const palette = getComputedStyle(document.documentElement);
   return {
-    text: dark ? "#dcebe6" : "#405651",
-    grid: dark ? "#38514a" : "#dce5e1",
-    bar: dark ? "#6ed4b3" : "#177c68",
+    text: palette.getPropertyValue("--muted").trim(),
+    grid: palette.getPropertyValue("--border").trim(),
+    bar: palette.getPropertyValue("--accent").trim(),
   };
 }
 
