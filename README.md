@@ -1,6 +1,6 @@
 # ResumeMatch AI
 
-**Live demo:** Deployment pending.  
+**Live demo:** [Open ResumeMatch AI](https://resumematch-ai-production-2bf211d4.up.railway.app/)  
 **Local demo:** Open `http://127.0.0.1:8000/` after starting the server below.
 
 Compare a PDF resume with an English job description. The dashboard shows where the wording
@@ -249,9 +249,14 @@ PROJECT_STATE.md      Development progress and verification history
 
 ## Deployment status
 
-The Dockerfile and Render configuration select lightweight mode. The local readiness route
-and deployment dependency selection have been checked. Container build, live URL and hosted
-memory use are pending verification.
+ResumeMatch AI is deployed on Railway in lightweight mode. On 9 December 2026,
+the live readiness endpoint reported that the skill extractor was loaded.
+A multipart upload of the repository's fictional PDF and sample job description
+returned HTTP 200 and a score of 39.12/100. Python and SQL matched; Data quality
+and Docker were detected only in the job description.
+
+The live demo currently uses Railway trial resources. Availability depends on
+the remaining trial allowance. The Windows setup above also runs the demo locally.
 
 ## Limitations and future improvements
 

@@ -74,3 +74,18 @@ This update supersedes the earlier progress and next-actions sections.
 - Decision: use a lightweight Docker image for the initial Render deployment.
 - Last full pytest result: 95 passed, 1 warning. Docker build and live deployment are unverified.
 - Next 3 actions: prepare deployment files, verify a container build and HTTP response, then run fresh-environment and regression checks.
+
+## Verified Railway deployment - 9 December 2026
+
+- This checkpoint supersedes earlier deployment-pending entries.
+- Phase 4: 5/5 complete. Project: 26/30 complete, 4 remaining.
+- The developer selected a public, open-source GitHub repository. MIT license presence still needs verification.
+- Render requested card verification. The developer chose to continue without a card and deployed to Railway.
+- Live URL: https://resumematch-ai-production-2bf211d4.up.railway.app/
+- Live readiness: lightweight, ready=true, skills_loaded=true, semantic_loaded=false.
+- Live upload: HTTP 200, score 39.12. Matched: Python, SQL. Missing: Data quality, Docker.
+- Fresh Windows install with cached model: 95 passed, 1 warning in 60.31 seconds.
+- Local benchmark: 20 verified uploads, p50 76.82 ms, p95 85.24 ms in lightweight mode.
+- Documentation: README, OpenAPI schema, model notes, benchmark, screenshots and demo GIF completed.
+- Outstanding: Phase 5 acceptance review, fixes/rechecks and portfolio polish. Step 3.5 remains deferred.
+- Next three actions: verify the README push, run the final acceptance review, then resolve outstanding checks.
