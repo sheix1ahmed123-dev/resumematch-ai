@@ -1,0 +1,42 @@
+{
+  "measured_at_utc": "2026-12-08T15:42:58.077194+00:00",
+  "machine": {
+    "os": "Microsoft Windows 11 Home",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-1240P",
+    "ram_gib": 15.6
+  },
+  "mode": "lightweight",
+  "endpoint": "POST /api/analyze",
+  "workload": "Localhost, one persistent HTTP client, sequential synthetic uploads",
+  "sample_pdf_bytes": 1150,
+  "job_characters": 215,
+  "warmup_requests_excluded": 1,
+  "verified_requests": 20,
+  "verified_score": 39.12,
+  "p50_ms": 76.82,
+  "p95_ms_nearest_rank": 85.24,
+  "server_working_set_mib_after_warmup": 351.86,
+  "server_working_set_mib_after_20_requests": 359.31,
+  "request_times_ms": [
+    75.54,
+    78.55,
+    71.15,
+    79.77,
+    80.88,
+    71.16,
+    75.33,
+    76.13,
+    74.23,
+    72.15,
+    77.52,
+    71.29,
+    70.15,
+    73.25,
+    80.64,
+    78.06,
+    79.3,
+    85.24,
+    85.81,
+    79.88
+  ]
+}
