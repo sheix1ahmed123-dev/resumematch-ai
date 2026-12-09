@@ -129,3 +129,35 @@
 @media print {
   #analyze-view, .site-header nav, .report-actions, #analysis-status { display: none !important; }
 }
+
+/* RoleFit hero spacing */
+#analyze-view > .intro {
+  display: grid;
+  grid-template-areas: "heading" "tag" "description";
+  justify-items: center;
+  row-gap: 9px;
+  margin-top: 0;
+  padding-top: clamp(12px, 1.4vw, 20px);
+}
+
+#analyze-view > .intro > h1 {
+  grid-area: heading;
+  margin: 0;
+}
+
+#analyze-view > .intro > .intro-tag {
+  grid-area: tag;
+}
+
+#analyze-view > .intro > p {
+  grid-area: description;
+  margin: 0;
+}
+
+
+/* RoleFit desktop scale */
+@media screen and (min-width: 1024px) {
+  body {
+    zoom: 1.05;
+  }
+}
